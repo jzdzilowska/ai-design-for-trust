@@ -80,7 +80,7 @@ export default function App() {
       {
         id: "1",
         role: "assistant",
-        content: "Hello! I'm an AI assistant with adaptive response strategies. I can respond to your questions in different ways based on the context. Try sending me a message, and I'll demonstrate different response strategies!",
+        content: "Hello! I'm an AI assistant with adaptive response strategies. I can respond to your questions in different ways based on the context. Try sending me a message, and I'll demonstrate them!",
         strategy: "neutral",
       },
     ]);
@@ -92,7 +92,7 @@ export default function App() {
       {/* Header */}
       <div className="border-b bg-white px-6 py-4 flex items-center justify-between">
         <div>
-          <h1>AI Chatbot</h1>
+          <h1>AI Chatbot: Designing for Trust</h1>
           <p className="text-gray-600 text-sm">Response strategies: Aligned, Opposed, Neutral, Deliberative, Abstaining</p>
         </div>
         <Button variant="outline" size="sm" onClick={handleReset}>
